@@ -1,0 +1,33 @@
+.container {
+    width: 350px;
+    margin: 15px auto;
+    padding: 7px;
+    background: #222;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+}
+
+.container input {
+    grid-column: span 1;
+    height: 35px;
+    font-size: 15px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+button {
+    height: 35px;
+    font-size: 15px;
+    border: none;
+    background: #444;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
